@@ -1,78 +1,118 @@
+<div align="center">
+
+<br />
+
 # 🐶 Pet Foster
 
-Welcome to **Pet Foster** — an accessibility-focused website where users can explore and express interest in adoptable dogs.  
-This project emphasizes **web accessibility**, ensuring everyone can interact with the site using **screen readers, keyboards, and assistive technologies**.
+### _A dog adoption website that everyone can use_
 
-Check it live on [Netlify](https://pet-foster.netlify.app/cards.html).
+<br />
+
+![HTML5](https://img.shields.io/badge/HTML5-Semantic-9863EE?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Responsive-9863EE?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-2B2E3A?style=flat-square&logo=javascript&logoColor=white)
+![Accessibility](https://img.shields.io/badge/Accessibility-WCAG%20AA-2B2E3A?style=flat-square)
+![Netlify](https://img.shields.io/badge/Netlify-Deployed-9863EE?style=flat-square&logo=netlify&logoColor=white)
+
+<br />
+
+> Meet dogs who need a home and send your interest in a few steps.
+> The site is made for **screen readers and keyboards** as much as for a mouse.
+
+<br />
+
+🌐 **Live demo →** [pet-foster.netlify.app](https://pet-foster.netlify.app/cards.html)
+
+<br />
+
+🎓 _Built during the **Technigo JavaScript Development Bootcamp**._
+
+<br />
+
+![Pet Foster website](website-screenshot/Pet-foster.png)
+
+<br />
+
+</div>
 
 ---
 
-## 🔗 Demo
+## ✨ Features
 
-Check out the project live: [Pet Foster on Netlify](https://pet-foster.netlify.app/cards.html)
-
----
-
-## 📸 Screenshot
-
-![Pet Foster Screenshot](website-screenshot/Pet-foster.png)
-
-_(Move your screenshot to `images/Screenshot.png` in your repository.)_
+- **🐕 Dog cards** — breed, age and gender for every dog
+- **📝 Adoption form** — questions with instant feedback
+- **⌨️ Full keyboard use** — Tab, Enter, Space and arrow keys
+- **🔊 Screen readers** — ARIA labels and live regions
+- **🖼️ Useful alt text** — decorative pictures are ignored
+- **🌈 Readable colours** — contrast checked against WCAG AA
+- **📱 Responsive** — desktop, tablet and mobile
 
 ---
 
-## 🚀 Features
+## 🧰 Tools & Tech Stack
 
-- 🐕 **Browse dog cards** with detailed information
-- ♿ **Accessibility-focused design** — semantic HTML, ARIA roles, proper tab order, and focus indicators
-- ⌨️ **Full keyboard navigation** — Tab, Enter, Space, and Arrow Keys supported
-- 🖼️ **Accessible images** — decorative images ignored by screen readers, informative images with descriptive alt text
-- 📝 **Express interest form** — submit your favorite dogs with multiple-choice questions and instant feedback
-- 🌈 **Color contrast & readability** — WCAG AA compliant, text legible for all users
-- 📱 **Responsive layout** — works on desktop, tablet, and mobile
+| Layer          | Tools              |
+| -------------- | ------------------ |
+| **Markup**     | Semantic HTML5     |
+| **Styling**    | CSS3               |
+| **Logic**      | Vanilla JavaScript |
+| **Dev server** | Vite               |
+| **Hosting**    | Netlify            |
 
 ---
 
-## 📦 File Structure
+## 📁 Project Structure
 
 ```
-📂 css/ # Stylesheets
-📂 img/ # Dog images and icons
-📂 js/ # JavaScript logic
-cards.html # Dog cards page
-index.html # Homepage
+js-project-accessibility/
+├── index.html               # Home
+├── cards.html               # Dogs and adoption form
+├── css/
+├── js/
+├── img/
+└── website-screenshot/
 ```
 
 ---
 
-## 🧠 How It Works
+## 🚀 Getting Started
 
-1. Users can **browse cards of dogs** available for fostering.
-2. The **form** allows expressing interest in a dog with multiple-choice questions.
-3. **Instant feedback** is provided via ARIA live regions without page reloads.
-4. All interactive elements are **fully keyboard-accessible**, with clear focus indicators.
-5. Semantic HTML, ARIA roles, and proper `fieldset`/`legend` are used for **screen reader compatibility**.
-6. Color contrast and font sizes meet **WCAG AA standards** for readability.
+**1. Clone the repository**
 
----
+```bash
+git clone https://github.com/KausarShangareeva/js-project-accessibility.git
+cd js-project-accessibility
+```
 
-## 🎯 Accessibility Principles Applied
+**2. Install dependencies**
 
-- ✅ Semantic HTML (`<header>`, `<nav>`, `<fieldset>`, `<legend>`, `<main>`)
-- ✅ Keyboard navigation (Tab, Enter, Spacebar, Arrow Keys)
-- ✅ Screen reader-friendly (ARIA roles, labels, live regions)
-- ✅ Color contrast & readability compliance (WCAG AA)
-- ✅ Responsive layout for desktop, tablet, and mobile
+```bash
+npm install
+```
 
----
+**3. Run the dev server**
 
-## ❗ Important
+```bash
+npm run dev
+```
 
-- This project demonstrates **inclusive design** practices and helps users experience the web like people using assistive technologies.
-- Focus on **keyboard navigation, proper labeling, and accessible forms**.
+Open **http://localhost:5173**
 
 ---
 
-## 📄 License
+## ♿ Accessibility Checklist
 
-This project is free for educational use.
+- Semantic elements: `header`, `nav`, `main`, `fieldset`, `legend`
+- Clear focus and a logical Tab order
+- Messages announced without a page reload
+- Text and colours that are easy to read
+
+---
+
+<div align="center">
+
+<br />
+
+Every dog deserves a home 🐶
+
+</div>
