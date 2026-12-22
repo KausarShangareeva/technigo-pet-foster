@@ -64,7 +64,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-accessibility/
+technigo-pet-foster/
 ├── index.html               # Home
 ├── cards.html               # Dogs and adoption form
 ├── css/
@@ -80,8 +80,8 @@ js-project-accessibility/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-accessibility.git
-cd js-project-accessibility
+git clone https://github.com/KausarShangareeva/technigo-pet-foster.git
+cd technigo-pet-foster
 ```
 
 **2. Install dependencies**
